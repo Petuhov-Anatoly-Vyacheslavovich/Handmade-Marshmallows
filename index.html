@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Валентина Добрюк — Маршмеллоу ручной работы | Калуга</title>
+  <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="marshmallow-loader">
+        <div class="mello mello-1"></div>
+        <div class="mello mello-2"></div>
+        <div class="mello mello-3"></div>
+      </div>
+      <p>Загружаем сладости...</p>
+    </div>
+  </div>
+  <canvas id="bg-canvas"></canvas>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon"></span>
+        <span class="logo-text">Valentina Mello</span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Главная</a></li>
+        <li><a href="#about" class="nav-link">Обо мне</a></li>
+        <li><a href="#products" class="nav-link">Продукция</a></li>
+        <li><a href="#storage" class="nav-link">Хранение</a></li>
+        <li><a href="#contact" class="nav-link">Контакты</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">✨ Ручная работа</div>
+      <h1 class="hero-title">
+        <span class="title-line">Маршмеллоу</span>
+        <span class="title-line accent">ручной работы</span>
+      </h1>
+      <p class="hero-subtitle">Калуга | Выездные мастер-классы</p>
+      <p class="hero-description">
+        Нежные, воздушные, созданные с любовью — маршмеллоу, которые тают во рту и согревают душу
+      </p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" id="orderBtn">
+          <span>Заказать</span>
+          <div class="btn-shine"></div>
+        </button>
+        <a href="#products" class="btn btn-secondary">
+          <span>Смотреть продукцию</span>
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+      <div class="hero-features">
+        <div class="feature-item">
+          <span class="feature-icon">🎨</span>
+          <span>Уникальный дизайн</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🌿</span>
+          <span>Натуральные ингредиенты</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🎁</span>
+          <span>Идеальный подарок</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-decoration">
+      <div class="floating-mello floating-1">🍬</div>
+      <div class="floating-mello floating-2">☁️</div>
+      <div class="floating-mello floating-3"></div>
+      <div class="floating-mello floating-4">✨</div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Знакомство</span>
+        <h2 class="section-title">Обо мне</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="about-content">
+        <div class="about-slider">
+          <div class="slider-container" id="aboutSlider">
+            <div class="slide active">
+              <div class="slide-icon">👋</div>
+              <h3>Всем доброго дня!</h3>
+              <p>Наше сообщество растёт и для тех, с кем мы лично не знакомы, хочу рассказать немного о себе.</p>
+            </div>
+            <div class="slide">
+              <div class="slide-icon">🎵</div>
+              <h3>Меня зовут Валентина</h3>
+              <p>По образованию я музыкант и психолог. В декрете захотелось освоить интересную творческую профессию.</p>
+            </div>
+            <div class="slide">
+              <div class="slide-icon">🎓</div>
+              <h3>Сертифицированный мастер</h3>
+              <p>Я прошла курсы по изготовлению маршмеллоу ручной работы у Светланы Нигамедьяновой и стала сертифицированным мастером.</p>
+            </div>
+            <div class="slide">
+              <div class="slide-icon">💕</div>
+              <h3>Маршмеллоу — это любовь</h3>
+              <p>Возможность делиться своим творчеством. Это то занятие, которое наполняет и вдохновляет каждый день.</p>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn slider-prev" id="sliderPrev">←</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn slider-next" id="sliderNext">→</button>
+          </div>
+        </div>
+
+        <div class="about-services">
+          <h3 class="services-title">Для вас я могу приготовить:</h3>
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon"></div>
+              <span>Наборы фигурок</span>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🎂</div>
+              <span>Топеры</span>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"></div>
+              <span>Букеты</span>
+            </div>
+            <div class="service-card">
+              <div class="service-icon">🎈</div>
+              <span>Шарики и сердечки в обсыпке</span>
+            </div>
+            <div class="service-card service-card-wide">
+              <div class="service-icon">🎓</div>
+              <span>Выездной мастер-класс</span>
+            </div>
+          </div>
+          <p class="services-note">
+            Для заказа пишите в сообщения группы. Я всегда на связи! Помогу с выбором самого лучшего подарка для вас и ваших близких 
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section products-section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Наши сладости</span>
+        <h2 class="section-title">Продукция</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="products-intro">
+        <div class="intro-card">
+          <h3>Маршмеллоу — это зефир?</h3>
+          <p class="intro-answer">Нет, друзья мои! Маршмеллоу — это маршмеллоу!</p>
+          <p>Несмотря на то что некоторые ингредиенты маршмеллоу присутствуют в зефире, данный десерт отличается по вкусу. Надо просто один раз попробовать и влюбиться 💕</p>
+        </div>
+        <div class="intro-card highlight">
+          <h3>Настоящее волшебство ✨</h3>
+          <p>Маршмеллоу очень нежный, воздушный десерт! Если добавить его в кофе или какао, он образует вкусную сливочную пенку. Вот где поистине происходит настоящее волшебство!</p>
+          <p class="intro-question">Что может быть лучше для дождливых осенних дней? ☕🌧️</p>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="ingredients-title">🌿 Натуральные и полезные ингредиенты:</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🥚</div>
+            <div class="ingredient-info">
+              <strong>Альбумин</strong>
+              <span>сухой яичный белок</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🧪</div>
+            <div class="ingredient-info">
+              <strong>Желатин</strong>
+              <span>натуральный</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🍬</div>
+            <div class="ingredient-info">
+              <strong>Сахар</strong>
+              <span>минимально</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon"></div>
+            <div class="ingredient-info">
+              <strong>Глюкозный сироп</strong>
+              <span>натуральный</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🩵</div>
+            <div class="ingredient-info">
+              <strong>Ароматизатор</strong>
+              <span>ванильно-сливочный</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🎨</div>
+            <div class="ingredient-info">
+              <strong>Пищевые красители</strong>
+              <span>минимально</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🩷</div>
+            <div class="ingredient-info">
+              <strong>Вода</strong>
+              <span>очищенная</span>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <div class="ingredient-icon">🌾</div>
+            <div class="ingredient-info">
+              <strong>Крахмал</strong>
+              <span>натуральный</span>
+            </div>
+          </div>
+        </div>
+        <p class="storage-note"> Срок хранения: от двух до трёх недель</p>
+      </div>
+
+      <div class="products-cta">
+        <h3>Заказывайте для себя и ваших близких:</h3>
+        <div class="products-list">
+          <div class="product-tag">🍬 Милые фигурки</div>
+          <div class="product-tag">💐 Воздушные букеты</div>
+          <div class="product-tag">🩷 Нежные сердечки</div>
+          <div class="product-tag">🎂 Топеры для торта</div>
+        </div>
+        <button class="btn btn-primary" id="orderBtn2">
+          <span>Сделать заказ</span>
+          <div class="btn-shine"></div>
+        </button>
+      </div>
+    </div>
+  </section>
+  <section class="section storage-section" id="storage">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Важно знать</span>
+        <h2 class="section-title">Хранение фигурок</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="storage-content">
+        <div class="storage-main-card">
+          <div class="storage-icon-large">📦</div>
+          <h3>Правила хранения маршмеллоу</h3>
+          <p class="storage-main-text">
+            Фигурки маршмеллоу хранятся в <strong>герметичной упаковке</strong> при комнатной температуре, вдали от прямых солнечных лучей и источников тепла — <strong>до 3 недель</strong>.
+          </p>
+        </div>
+
+        <div class="storage-tips">
+          <div class="tip-card">
+            <div class="tip-icon">⚠️</div>
+            <h4>Важно!</h4>
+            <p>Со временем фигурки подсыхают и могут высохнуть до состояния безе</p>
+          </div>
+          <div class="tip-card warning">
+            <div class="tip-icon"></div>
+            <h4>Подарочная коробка</h4>
+            <p><strong>НЕ ЯВЛЯЕТСЯ</strong> герметичной упаковкой! В ней фигурки высохнут в течение 2-3 дней</p>
+          </div>
+          <div class="tip-card success">
+            <div class="tip-icon">✅</div>
+            <h4>Рекомендация</h4>
+            <p>Хранить фигурки до 3 недель в <strong>целлофановом пакете</strong> или <strong>закрытом контейнере</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Свяжитесь со мной</span>
+        <h2 class="section-title">Обратная связь</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <p class="contact-text">
+            По всем вопросам пишите в л/с или сообщения группы. Также мне можно написать по номеру телефона:
+          </p>
+          <a href="tel:89158920567" class="contact-phone">
+            <span class="phone-icon">📱</span>
+            <span>8 (915) 892-05-67</span>
+          </a>
+          <div class="contact-messengers">
+            <a href="https://wa.me/89158920567" class="messenger-btn whatsapp" target="_blank">
+              <span class="messenger-icon">💬</span>
+              <span>WhatsApp</span>
+            </a>
+            <a href="https://t.me/+79158920567" class="messenger-btn telegram" target="_blank">
+              <span class="messenger-icon">✈️</span>
+              <span>Telegram</span>
+            </a>
+          </div>
+          <div class="contact-delivery">
+            <h4> Доставка</h4>
+            <p>По всей России через <strong>Почту России</strong> или <strong>СДЭК</strong></p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <h3>Оставить заявку</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="formName" required>
+              <label for="formName">Ваше имя</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="formPhone" required>
+              <label for="formPhone">Телефон</label>
+            </div>
+            <div class="form-group">
+              <textarea id="formMessage" rows="4" required></textarea>
+              <label for="formMessage">Сообщение</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Отправить</span>
+              <div class="btn-shine"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">🍬</span>
+        <span>Valentina Mello</span>
+      </div>
+      <p class="footer-text">Маршмеллоу ручной работы | Калуга</p>
+      <p class="footer-copy">© 2024 Валентина Добрюк. Все права защищены.</p>
+    </div>
+  </footer>
+  <div class="modal" id="orderModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🍬 Оформить заказ</h3>
+        <button class="modal-close" id="closeModalBtn">×</button>
+      </div>
+      <p class="modal-subtitle">Заполните форму и я свяжусь с вами в ближайшее время</p>
+      <form class="modal-form" id="orderForm">
+        <div class="form-group">
+          <input type="text" id="orderName" required>
+          <label for="orderName">Ваше имя</label>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="orderPhone" required>
+          <label for="orderPhone">Телефон</label>
+        </div>
+        <div class="form-group">
+          <select id="orderProduct" required>
+            <option value="" disabled selected>Выберите продукцию</option>
+            <option value="figures">Наборы фигурок</option>
+            <option value="toppers">Топеры</option>
+            <option value="bouquets">Букеты</option>
+            <option value="hearts">Шарики и сердечки</option>
+            <option value="masterclass">Выездной мастер-класс</option>
+          </select>
+          <label for="orderProduct">Что вас интересует?</label>
+        </div>
+        <div class="form-group">
+          <textarea id="orderMessage" rows="3"></textarea>
+          <label for="orderMessage">Комментарий (необязательно)</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <span>Отправить заказ</span>
+          <div class="btn-shine"></div>
+        </button>
+      </form>
+      <div class="modal-alt-contact">
+        <p>Или напишите напрямую:</p>
+        <div class="modal-messengers">
+          <a href="https://wa.me/89158920567" class="messenger-btn whatsapp" target="_blank">
+            <span>💬 WhatsApp</span>
+          </a>
+          <a href="https://t.me/+79158920567" class="messenger-btn telegram" target="_blank">
+            <span>✈️ Telegram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button class="scroll-top" id="scrollTopBtn">
+    <span>↑</span>
+  </button>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="assets/scripts/script.js"></script>
+</body>
+
+</html>
